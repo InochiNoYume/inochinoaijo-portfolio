@@ -96,3 +96,11 @@ a:focus-visible { outline: 2px solid var(--nuclear); outline-offset: 5px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+.page-intro { min-height: 68vh; padding: clamp(5rem, 12vw, 11rem) var(--page-gutter); max-width: 1450px; }
+.page-intro h1 { font: clamp(4rem, 11vw, 10rem)/.86 var(--font-display); letter-spacing: -.09em; text-transform: uppercase; margin: 3rem 0; }
+.page-intro h1 em { color: var(--nuclear); font-style: normal; }
+.page-intro > p { max-width: 620px; color: var(--concrete); font-size: clamp(1.05rem, 1.8vw, 1.35rem); line-height: 1.7; }
+.text-link { display: inline-block; margin-top: 3rem; padding-bottom: .5rem; border-bottom: 1px solid var(--nuclear); font-family: var(--font-mono); font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; }
+.status-line { display: flex; align-items: center; gap: .7rem; margin-top: 2rem; color: var(--concrete); font: .65rem var(--font-mono); letter-spacing: .08em; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--nuclear); box-shadow: 0 0 0 4px rgba(200,255,54,.12); }
