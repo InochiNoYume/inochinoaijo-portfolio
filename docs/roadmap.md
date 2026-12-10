@@ -1,93 +1,73 @@
-# INOCHI — Implementation Roadmap
+# INOCHI® — Development Roadmap
 
-## Phase 01 — Planning and documentation
-- [x] Establish repository foundation.
-- [x] Define creative direction and project principles.
-- [x] Document architecture, data, security, deployment and content rules.
-- [ ] Review and approve the initial documentation.
+## Phase 1 — Planning and documentation
+- [x] Repository and documentation created.
+- [x] Product scope, architecture and security principles defined.
+- [x] Independent brand positioning and content integrity rules established.
 
-**Exit criteria:** project scope, visual direction, security boundaries and implementation sequence are clear.
+## Phase 2 — Visual system
+- [x] Industrial × Fashion / Bold Experimental direction.
+- [x] Color tokens and typography roles locked.
+- [x] Initial CSS tokens and responsive editorial primitives implemented.
+- [ ] Review at mobile, tablet and desktop widths.
+- [ ] Complete contrast, keyboard and reduced-motion checks.
 
-## Phase 02 — Visual system
-- [ ] Prototype wordmark and identity applications.
-- [ ] Select final typefaces after testing.
-- [ ] Define CSS tokens and layout primitives.
-- [ ] Build navigation, metadata, buttons, gallery and editorial components.
-- [ ] Prototype responsive layouts and motion.
-- [ ] Review accessibility and reduced-motion behavior.
+## Phase 3 — Public website
+- [x] Initialize Astro + TypeScript.
+- [x] Create bilingual homepage foundations.
+- [x] Add locale-aware root entry and language preference selector.
+- [ ] Build About, Portfolio, Clothing, Decoration, Creative Process, Skills, Experience and Contact.
+- [ ] Add Privacy, Credits, 404 and maintenance pages.
+- [ ] Add genuine content and creative assets.
 
-## Phase 03 — Public website
-- [ ] Set up Astro + TypeScript.
-- [ ] Build home, about, portfolio, clothing, decoration and creative-process pages.
-- [ ] Add skills, truthful experience, contact, privacy, credits, 404 and maintenance pages.
-- [ ] Add project detail pages and accessible galleries.
-- [ ] Use honest placeholders until genuine work is ready.
+## Phase 4 — Bilingual system
+- [x] Establish /en/ and /es/ route foundations.
+- [x] Add explicit language selector and first-party preference cookie.
+- [ ] Complete translation parity and metadata.
+- [ ] Verify locale precedence and cookie-disabled behavior.
 
-## Phase 04 — Bilingual experience
-- [ ] Implement `/en/` and `/es/` routes.
-- [ ] English default; complete Spanish translation.
-- [ ] Add EN/ES selector.
-- [ ] Persist explicit selection in `inochi_language` for 365 days.
-- [ ] Respect explicit locale routes and saved root preference.
-- [ ] Add localized SEO, canonical and hreflang metadata.
+## Phase 5 — Supabase
+- [ ] Connect project using public/publishable client key.
+- [ ] Create migrations, tables, relationships and indexes.
+- [ ] Configure RLS, Auth and Storage policies.
+- [ ] Verify public reads and private writes.
 
-## Phase 05 — Supabase foundation
-- [ ] Review provider terms, age/guardian requirements and pricing.
-- [ ] Create schema migrations and relationships.
-- [ ] Implement and test RLS.
-- [ ] Configure Auth and Storage.
-- [ ] Add safe seed data only.
-
-## Phase 06 — CMS
-- [ ] Private authentication and dashboard.
-- [ ] Project CRUD and publication workflow.
+## Phase 6 — CMS
+- [ ] Private login and secure sessions.
+- [ ] Dashboard and project CRUD.
 - [ ] Translation and media management.
-- [ ] Site content and skills management.
-- [ ] Private contact-message inbox.
+- [ ] Private message management.
 
-## Phase 07 — Contact system
-- [ ] Build accessible form.
-- [ ] Add Worker validation, anti-spam and rate limits.
-- [ ] Store messages privately.
-- [ ] Define retention and deletion behavior.
-- [ ] Test errors, abuse limits and privacy boundaries.
+## Phase 7 — Contact
+- [ ] Contact form, validation, anti-spam and rate limits.
+- [ ] Private message storage.
+- [ ] Retention and deletion policy.
 
-## Phase 08 — Email
-- [ ] Evaluate Resend quotas, domain requirements and terms.
-- [ ] Configure notifications only after approval.
-- [ ] Test delivery and failure handling.
-- [ ] Avoid exposing private sender addresses unnecessarily.
+## Phase 8 — Email
+- [ ] Verify Resend eligibility, quotas and domain requirements.
+- [ ] Configure and test notifications.
 
-## Phase 09 — INOCHI AI
-- [ ] Build assistant interface.
-- [ ] Connect Gemini through a Worker secret.
-- [ ] Restrict context to published portfolio content.
-- [ ] Implement bilingual behavior, input limits and rate limits.
-- [ ] Keep chat history session-only.
-- [ ] Test refusals, errors and data boundaries.
+## Phase 9 — INOCHI AI
+- [ ] Bilingual assistant interface.
+- [ ] Gemini through Worker secret.
+- [ ] Public-content-only context and rate limits.
+- [ ] Session-only conversation history.
 
-## Phase 10 — Quality and optimization
-- [ ] Responsive and cross-browser audit.
-- [ ] Accessibility audit with axe and manual keyboard checks.
-- [ ] Lighthouse and performance review.
-- [ ] SEO, link and locale parity checks.
-- [ ] Security and privacy audit.
-- [ ] Verify image quality and caching rules.
+## Phase 10 — Optimization and audit
+- [ ] Responsive, accessibility and performance audits.
+- [ ] SEO and metadata.
+- [ ] Security/privacy review.
+- [ ] Automated build, E2E and regression tests.
 
 ## Phase 11 — Deployment
-- [ ] Configure GitHub Actions.
-- [ ] Connect approved Cloudflare and Supabase environments.
-- [ ] Add secrets securely.
-- [ ] Deploy and validate production.
-- [ ] Document rollback and operational checks.
+- [ ] GitHub Actions.
+- [ ] Cloudflare Pages and Workers.
+- [ ] Production variables and secrets.
+- [ ] Deploy and verify.
 
 ## Phase 12 — Portfolio readiness
-- [ ] Produce genuine clothing and decoration studies.
-- [ ] Photograph and document process.
-- [ ] Write accurate English and Spanish case studies.
-- [ ] Review the portfolio as a coherent body of work.
-- [ ] Prepare a separate presentation/application if needed.
+- [ ] Develop genuine clothing and decoration studies.
+- [ ] Document research, sketches, decisions and outcomes.
+- [ ] Prepare portfolio presentation and final content review.
 
-## Release quality gates
-
-A phase is not complete until its work is functionally tested, visually reviewed, responsive, accessible, secure and—where applicable—available in both languages. Never report a test as passed unless it has actually been run.
+A phase is not complete until its functionality, responsive behavior, accessibility, security/privacy impact and English/Spanish parity have been checked. Never mark an untested result as passed.
